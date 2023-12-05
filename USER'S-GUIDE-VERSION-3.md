@@ -316,7 +316,7 @@ Better calibration is possible using the calibration commands
 1. Have your Raspberry Pi ready with the latest OS.
 2. Enable I2C communication:
 ```bash
-sudo raspi-config
+sudo raspi-config nonint do_i2c 0
 ```
 3. Install the megaind software from github.com:
 ```bash
