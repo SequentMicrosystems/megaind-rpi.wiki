@@ -3,10 +3,11 @@
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/016b6def-5d72-46fe-9b74-eb3588383952)
 
 The second generation of our Industrial Automation card brings to the Raspberry Pi platform all the
-building blocks required for Industrial Automation projects. Stackable to 8 levels, the card works with all
-Raspberry Pi versions, from Zero to 5.
+building blocks required for Industrial Automation projects. Stackable to 8 levels, the card works with all Raspberry Pi versions, from Zero to 5.
+
 Two of the Raspberry Pi’s GPIO pins are used for I2C communication. Another pin is allocated for the
 interrupt handler, leaving 23 GPIO pins available for the user.
+
 Read four sensors with optically isolated, 12 bit 4-20mA inputs, and control four actuators using 4-20mA
 outputs. Read four sensors with 12-bit 0-10V or -10V to +10V inputs, and control four actuators with 13
 bit 0-10V outputs. Drive four heavy-duty 24VDC/4A loads with MOSFET outputs. Read four optically
@@ -14,10 +15,11 @@ isolated digital inputs. Program four LEDs to display the state of any digital o
 Keep time indefinitely even during a power failure using the Real-Time Clock with battery backup.
 Activate the hardware watchdog to monitor and power cycle the industrial Raspberry Pi in case of
 software lockup.
+
 TVS diodes on all inputs protect the card for external ESD. Onboard resettable fuse protects it from
 accidental shorts.
+
 RS485 and 1-Wire ports for communication
-3 of 19
 
 
 ### FEATURES
@@ -44,10 +46,11 @@ RS485 and 1-Wire ports for communication
 - Python Library
 - Node-Red nodes
 - MODBUS interface
+
 All inputs and outputs use pluggable connectors which permit easy wiring access when multiple cards
 are stacked. Up to eight Industrial Automation Cards can be stacked on top of one Raspberry Pi. The
-cards share a serial I2C bus using only two of the Raspberry Pi's GPIO pins to manage all eight cards. This
-feature leaves the remaining 24 GPIOs available for the user.
+cards share a serial I2C bus using only two of the Raspberry Pi's GPIO pins to manage all eight cards. This feature leaves the remaining 24 GPIOs available for the user.
+
 The four general purpose LED's can be associated with the analog inputs or other controlled processes.
 4 of 19
 
@@ -120,9 +123,11 @@ If jumpers are installed, Raspberry Pi can communicate with any device with an R
 configuration the card is a passive bridge which implements only the hardware levels required by the
 RS485 protocol. To use this configuration, you need to tell the local processor to release control of the
 RS485 bus:
+
 ```bash
 megaind 0 rs4845wr 0 0 0 0 0
 ```
+
 If jumpers are removed, the card operates as MODBUS slave and implements the MODBUS RTU
 protocol. Any MODBUS master can access all the card's inputs, and set all the outputs using standard
 MODBUS commands. A detailed list of commands implemented can be found on GitHub:
@@ -147,10 +152,12 @@ DS18B20 temperature sensor.
 The Industrial Automation Card requires an external 24VDC regulated power supply. Power is supplied
 to the board through a 2 pin pluggable connector located in the upper right corner of the board. The
 power led is controlled by the processor and is flashing to indicate normal operation.
+
 A local 5V regulator supplies up to 3A power to Raspberry Pi, and a 3.3V regulator powers the digital
 circuits. An isolated 5V to 5V DC-DC converter is used to power the optically isolated open drain outputs.
 Two more 5V to 12V converters are used to generate the +/-12V required to read the -10V to +12V
 inputs.
+
 If multiple Industrial Automation Card are stacked on top of each other, we recommend using a single
 24VDC power supply to power all the cards. The user must split the cable and run the wires to each
 card.
@@ -184,9 +191,11 @@ The Industrial Automation Card has four 0-10V outputs. Each output can supply a 
 
 The Industrial Automation Card has four 4-20mA optically isolated inputs and four 4-20mA outputs,
 driven by open-drain MOSFETS.
+
 Since 4-20mA current loops are optically isolated from the system ground, they can be used with
 isolated on non-isolated, 2, 3 or 4 wire transmitters. In all cases you need to provide external power
 supply (up to 24VDC).
+
 Typical configuration of the input loops:
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/bb2f36f0-a7a1-49a2-b30b-46b68dd9571e)
@@ -211,6 +220,7 @@ Typical configuration of the input loops:
 
 The 4-20mA outputs are driven by Open Drain MOSFETS with a common ground. Connect your 4-20mA
 receiver as shown in the following diagram:
+
 ** LEGEND **:
 (1) External 4-20mA Transmitter
 (2) Industrial Automation Card
@@ -238,11 +248,14 @@ The Industrial Automation Card has four open drain outputs. Each output can driv
 
 
 ### HARDWARE WATCHDOG
+
 The Industrial Automation Card contains a built-in hardware watchdog which will guarantee that your
 mission-critical project will continue running even if Raspberry Pi software hangs up. After power up the
 watchdog is disabled, and becomes active after it receives the first reset.
+
 The default timeout is 120 seconds. Once activated, if it does not receive a reset from Raspberry Pi
 within 2 minutes, the watchdog cuts the power and restores it after 10 seconds.
+
 Raspberry Pi needs to issue a reset command on the I2C port before the timer on the watchdog expires.
 The timer period after power up and the active timer period can be set from the command line. The
 number of resets is stored in flash and can be accessed or cleared from the command line. All the
@@ -252,17 +265,17 @@ watchdog commands are described by the online help function.
 ### ANALOG INPUTS/OUTPUTS CALIBRATION
 
 All the analog inputs and outputs are calibrated at the factory, but firmware commands permit the user
-to re-calibrate the board, or to calibrate it to better precision. All inputs and outputs are calibrated in
-two points; select the two points as close to possible to the two ends of scale. To calibrate the inputs,
-the user must provide analog signals. (Example: to calibrate 4-20mA inputs, the user must provide a
-4mA and 20mA current source). To calibrate the outputs, the user must issue a command to set the
+to re-calibrate the board, or to calibrate it to better precision. All inputs and outputs are calibrated in two points; select the two points as close to possible to the two ends of scale. To calibrate the inputs, the user must provide analog signals. (Example: to calibrate 4-20mA inputs, the user must provide a 4mA and 20mA current source). To calibrate the outputs, the user must issue a command to set the
 output to a desired value, measure the result and issue the calibration command to store the value.
+
 The values are stored in flash and the input curve is assumed to be linear. If a mistake is made during
 calibration by typing the wrong command, a RESET command can be used to reset all the channels in the
 corresponding group to factory values. After RESET calibration can be restarted.
+
 The board can be calibrated without a source of analog signals, by calibrating first the outputs and then
 routing the calibrated outputs to corresponding inputs. The following commands are available for
 calibration:
+
 CALIBRATE 0-10V INPUTS: megaind <id> uincal <channel> <value>
 RESET CALIBRATION OF 0-10V INPUTS: megaind <id> uncalrst <channel>
 CALIBRATE 4-20mA INPUTS: megaind <id> iincal <channel> <value>
