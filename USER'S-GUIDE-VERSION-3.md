@@ -4,7 +4,7 @@
 
 The second generation of our Industrial Automation card brings to the Raspberry Pi platform all the
 building blocks required for Industrial Automation projects. Stackable to 8 levels, the card works with all
-Raspberry Pi versions, from Zero to 4.
+Raspberry Pi versions, from Zero to 5.
 Two of the Raspberry Pi’s GPIO pins are used for I2C communication. Another pin is allocated for the
 interrupt handler, leaving 23 GPIO pins available for the user.
 Read four sensors with optically isolated, 12 bit 4-20mA inputs, and control four actuators using 4-20mA
