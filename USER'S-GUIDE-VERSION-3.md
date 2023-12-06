@@ -327,6 +327,7 @@ sudo raspi-config
 
 3. Install the megaind software from github.com:
 ```bash
+cd
 git clone https://github.com/SequentMicrosystems/megaind-rpi.git
 cd megaind-rpi
 sudo make install
