@@ -1,4 +1,4 @@
-### GENERAL DESCRIPTION
+## General Description
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/016b6def-5d72-46fe-9b74-eb3588383952)
 
@@ -22,7 +22,7 @@ accidental shorts.
 RS485 and 1-Wire ports for communication
 
 
-### FEATURES
+## Features
 
 - Four Optically Isolated Digital Inputs with status LEDs
 - Four 0 - 10V or ±10V Analog Inputs
@@ -55,7 +55,7 @@ The four general purpose LED's can be associated with the analog inputs or other
 4 of 19
 
 
-### WHAT IS IN YOUR KIT
+## What's in Your Kit
 
 1. Industrial Automation Card for Raspberry Pi
 
@@ -80,7 +80,7 @@ JUMPERS section if you plan to use multiple Industrial Automation Card.
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/dbe22a76-0f24-4c5f-85ed-6081ef4de845)
 
-### QUICK START-UP GUIDE
+## Quick Start-up Guide
 
 1. Plug your Industrial Automation Card on top of your Raspberry Pi and power up the system.
 
@@ -102,7 +102,7 @@ megaind
 The program will respond with a list of available commands.
 
 
-### BOARD LAYOUT
+## Board Layout
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/5241cb73-9617-4505-93f4-293553762d81)
 
@@ -110,13 +110,13 @@ Four General Purpose LEDs can be controlled in software. The LEDs can be activat
 of any input, output or external process.
 
 
-### STACK LEVEL JUMPERS
+## Stack Level Jumpers
 
 The left three position of the connector J3 are used to select the stack level of the card:
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/434097d1-e66b-4513-9de1-ee5ee1c32300)
 
-### RS-485/MODBUS COMMUNICATION
+## RS-485/modbus Communication
 
 The Industrial Automation Card contains a standard RS485 transceiver which can be accessed both by
 the local processor and by Raspberry Pi. The desired configuration is set from two bypass jumpers on
@@ -142,18 +142,18 @@ control (jumpers removed) the RS485 signals. See the command line online help fo
 information.
 
 
-### 1-WIRE PORT
+## 1-wire Port
 
 The 1-Wire port is controlled by the local processor. It can be used to read temperatures using the
 DS18B20 temperature sensor.
 
 
-### RASPBERRY PI HEADER
+## Raspberry Pi Header
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/8833f18e-df0c-4b60-b90e-22839ee4e7e9)
 
 
-### POWER REQUIREMENTS
+## Power Requirements
 
 The Industrial Automation Card requires an external 24VDC regulated power supply. Power is supplied
 to the board through a 2 pin pluggable connector located in the upper right corner of the board. The
@@ -171,7 +171,7 @@ card.
 ** POWER CONSUMPTION **:
 - 50 mA @ +24V
 
-### 0-10V INPUTS
+## 0-10V Inputs
 
 The Industrial Automation Card can measure four 0-10V or -10V to +10V signals using 12 bit A/D
 converters embedded in the STM microcontroller. Thus, the 1 bit error in the first case is 2.4mV, while in
@@ -187,14 +187,14 @@ the second case is 4.9mV. One jumper per each channel permits switching the inpu
 >> ±10V INPUTS CONFIGURATIONL JUMPERS ON
 
 
-### 0-10V OUTPUTS
+## 0-10V Outputs
 
 The Industrial Automation Card has four 0-10V outputs. Each output can supply a current of up to 10mA.
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/6ae8f67d-97e8-40a9-a036-cf6d7926696b)
 
 
-### 4-20mA CURRENT LOOPS
+## 4-20mA Current Loops
 
 The Industrial Automation Card has four 4-20mA optically isolated inputs and four 4-20mA outputs,
 driven by open-drain MOSFETS.
@@ -235,7 +235,7 @@ receiver as shown in the following diagram:
 (4) External 4-20mA Receiver
 
 
-### OPTICALLY-ISOLATED INPUTS
+## Optically-isolated Inputs
 
 The Industrial Automation Card has four optically isolated inputs which can measure signals between 5V
 to 12V. Each channel has a 4.3K internal resistor in series with the input.
@@ -245,7 +245,7 @@ to 12V. Each channel has a 4.3K internal resistor in series with the input.
 >> OPTICALLY ISOLATED INPUTS CONFIGURATION
 
 
-### OPEN DRAIN OUTPUTS
+## Open Drain Outputs
 
 The Industrial Automation Card has four open drain outputs. Each output can drive maximum 24V and
 2A continuous current, or 4A peak current for a limited time.
@@ -255,7 +255,7 @@ The Industrial Automation Card has four open drain outputs. Each output can driv
 >> OPEN DRAIN OUTPUTS CONFIGURATION
 
 
-### HARDWARE WATCHDOG
+## Hardware Watchdog
 
 The Industrial Automation Card contains a built-in hardware watchdog which will guarantee that your
 mission-critical project will continue running even if Raspberry Pi software hangs up. After power up the
@@ -270,7 +270,7 @@ number of resets is stored in flash and can be accessed or cleared from the comm
 watchdog commands are described by the online help function.
 
 
-### ANALOG INPUTS/OUTPUTS CALIBRATION
+## Analog Inputs/Outputs Calibration
 
 All the analog inputs and outputs are calibrated at the factory, but firmware commands permit the user
 to re-calibrate the board, or to calibrate it to better precision. All inputs and outputs are calibrated in two points; select the two points as close to possible to the two ends of scale. To calibrate the inputs, the user must provide analog signals. (Example: to calibrate 4-20mA inputs, the user must provide a 4mA and 20mA current source). To calibrate the outputs, the user must issue a command to set the
@@ -294,7 +294,7 @@ CALIBRATE 4-20mA OUTPUTS: megaind <id> ioutcal <channel> <value>
 RESET CALIBRATION OF 4-20mA INPUTS: megaind <id> ioutcalrst <channel>
 
 
-### HARDWARE SPECIFICATIONS
+## Hardware Specifications
 
 ON BOARD RESETTABLE FUSE: 1A
 ** 0-10V INPUTS **:
@@ -315,7 +315,7 @@ ON BOARD RESETTABLE FUSE: 1A
 • PWM Frequency 4.8KHz
 
 
-### LINEARITY OVER FULL SCALE
+## Linearity Over Full Scale
 
 Analog inputs are processed using 12 bit A/D converters internal to the on-board processor. The inputs
 are sampled at 1KHz. All inputs and outputs are calibrated at test time at the end points and values are
@@ -327,12 +327,12 @@ results:
 Better calibration is possible using the calibration commands
 
 
-### MECHANICAL SPECIFICATIONS
+## Mechanical Specifications
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/a817cfb9-702e-4a8d-a99f-20914012a571)
 
 
-### SOFTWARE SETUP
+## Software Setup
 
 1. Have your Raspberry Pi ready with the latest OS.
 
