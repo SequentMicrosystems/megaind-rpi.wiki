@@ -81,8 +81,11 @@ JUMPERS section if you plan to use multiple Industrial Automation Card.
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/dbe22a76-0f24-4c5f-85ed-6081ef4de845)
 
 ### QUICK START-UP GUIDE
+
 1. Plug your Industrial Automation Card on top of your Raspberry Pi and power up the system.
+
 2. Enable I2C communication on Raspberry Pi using raspi-config.
+
 3. Install the software from github.com:
 ```bash
 cd
@@ -90,10 +93,12 @@ git clone https://github.com/SequentMicrosystems/megaind-rpi.git
 cd megaind-rpi
 sudo make install
 ```
+
 4. Run the software:
 ```bash
 megaind
 ```
+
 The program will respond with a list of available commands.
 
 
@@ -147,6 +152,7 @@ DS18B20 temperature sensor.
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/8833f18e-df0c-4b60-b90e-22839ee4e7e9)
 
+
 ### POWER REQUIREMENTS
 
 The Industrial Automation Card requires an external 24VDC regulated power supply. Power is supplied
@@ -186,6 +192,7 @@ the second case is 4.9mV. One jumper per each channel permits switching the inpu
 The Industrial Automation Card has four 0-10V outputs. Each output can supply a current of up to 10mA.
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/6ae8f67d-97e8-40a9-a036-cf6d7926696b)
+
 
 ### 4-20mA CURRENT LOOPS
 
@@ -236,6 +243,7 @@ to 12V. Each channel has a 4.3K internal resistor in series with the input.
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/051eb9d7-80f5-4c97-b61e-d05594b70aee)
 
 >> OPTICALLY ISOLATED INPUTS CONFIGURATION
+
 
 ### OPEN DRAIN OUTPUTS
 
@@ -327,6 +335,7 @@ Better calibration is possible using the calibration commands
 ### SOFTWARE SETUP
 
 1. Have your Raspberry Pi ready with the latest OS.
+
 2. Enable I2C communication:
 ```bash
 sudo raspi-config
@@ -339,16 +348,19 @@ sudo raspi-config
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/e6b73bcf-a14a-4588-b693-0d00064c00dd)
 
 3. Install the megaind software from github.com:
+
 ```bash
 cd
 git clone https://github.com/SequentMicrosystems/megaind-rpi.git
 cd megaind-rpi
 sudo make install
 ```
+
 4. Run the software:
 ```bash
 megaind
 ```
+
 The program will respond with a list of available commands.
 
 Run "megaind -h" for online help.
