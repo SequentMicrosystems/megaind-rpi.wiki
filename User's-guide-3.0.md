@@ -52,7 +52,6 @@ are stacked. Up to eight Industrial Automation Cards can be stacked on top of on
 cards share a serial I2C bus using only two of the Raspberry Pi's GPIO pins to manage all eight cards. This feature leaves the remaining 24 GPIOs available for the user.
 
 The four general purpose LED's can be associated with the analog inputs or other controlled processes.
-4 of 19
 
 
 ## What's in Your Kit
@@ -62,12 +61,11 @@ The four general purpose LED's can be associated with the analog inputs or other
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/e6277bf9-af8d-453c-9938-04da51baafd7)
 
 2. Mounting hardware
+    - Four M2.5x18mm male-female brass standoffs
+    - Four M2.5x5mm brass screws
+    - Four M2.5 brass nuts
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/205d732b-9de2-4cd8-be4f-5e6898361994)
-
-a. Four M2.5x18mm male-female brass standoffs
-b. Four M2.5x5mm brass screws
-c. Four M2.5 brass nuts
 
 3. Two jumpers.
 
@@ -83,9 +81,7 @@ JUMPERS section if you plan to use multiple Industrial Automation Card.
 ## Quick Start-up Guide
 
 1. Plug your Industrial Automation Card on top of your Raspberry Pi and power up the system.
-
 2. Enable I2C communication on Raspberry Pi using raspi-config.
-
 3. Install the software from github.com:
 ```bash
 cd
@@ -98,7 +94,6 @@ sudo make install
 ```bash
 megaind
 ```
-
 The program will respond with a list of available commands.
 
 
