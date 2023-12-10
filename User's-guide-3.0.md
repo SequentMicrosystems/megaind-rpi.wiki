@@ -158,6 +158,7 @@ power led is controlled by the processor and is flashing to indicate normal oper
 
 A local 5V regulator supplies up to 3A power to Raspberry Pi, and a 3.3V regulator powers the digital
 circuits. An isolated 5V to 5V DC-DC converter is used to power the optically isolated open drain outputs.
+
 Two more 5V to 12V converters are used to generate the +/-12V required to read the -10V to +12V
 inputs.
 
