@@ -392,6 +392,7 @@ megaind
 The program will respond with a list of available commands.
 
 Run "megaind -h" for online help.
+
 After installing the software, you can update it to the latest version with the commands:
 ```bash
 cd ~/megaind-rpi
