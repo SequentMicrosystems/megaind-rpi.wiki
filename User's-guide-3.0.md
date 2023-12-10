@@ -131,7 +131,9 @@ megaind 0 rs4845wr 0 0 0 0 0
 If jumpers are removed, the card operates as MODBUS slave and implements the MODBUS RTU
 protocol. Any MODBUS master can access all the card's inputs, and set all the outputs using standard
 MODBUS commands. A detailed list of commands implemented can be found on GitHub:
+
 https://github.com/SequentMicrosystems/megaind-rpi/blob/master/Modbus.md
+
 In both configurations the local processor needs to be programmed to release (jumpers installed) or
 control (jumpers removed) the RS485 signals. See the command line online help for further
 information.
