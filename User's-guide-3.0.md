@@ -282,33 +282,57 @@ The board can be calibrated without a source of analog signals, by calibrating f
 routing the calibrated outputs to corresponding inputs. The following commands are available for
 calibration:
 
-CALIBRATE 0-10V INPUTS: megaind <id> uincal <channel> <value>
-RESET CALIBRATION OF 0-10V INPUTS: megaind <id> uncalrst <channel>
-CALIBRATE 4-20mA INPUTS: megaind <id> iincal <channel> <value>
-RESET CALIBRATION OF 4-20mA INPUTS: megaind <id> iincalrst <channel>
-CALIBRATE 0-10V OUTPUTS: megaind <id> uoutcal <channel> <value>
-RESET CALIBRATION OF 0-10V OUTPUTS: megaind <id> uoutcalrst <channel>
-CALIBRATE 4-20mA OUTPUTS: megaind <id> ioutcal <channel> <value>
-RESET CALIBRATION OF 4-20mA INPUTS: megaind <id> ioutcalrst <channel>
-
+Calibrate 0-10V Inputs:
+```bash
+megaind <id> uincal <channel> <value>
+```
+Reset Calibration of 0-10V Inputs:
+```bash
+megaind <id> uncalrst <channel>
+```
+Calibrate 4-20mA Inputs:
+```bash
+megaind <id> iincal <channel> <value>
+```
+Reset Calibration of 4-20mA Inputs:
+```bash
+megaind <id> iincalrst <channel>
+```
+Calibrate 0-10V Outputs:
+```bash
+megaind <id> uoutcal <channel> <value>
+```
+Reset Calibration of 0-10V Outputs:
+```bash
+megaind <id> uoutcalrst <channel>
+```
+Calibrate 4-20mA Outputs:
+```bash
+megaind <id> ioutcal <channel> <value>
+```
+```bash
+Reset Calibration of 4-20mA Outputs:
+```bash
+megaind <id> ioutcalrst <channel>
+```
 
 ## Hardware Specifications
 
 ON BOARD RESETTABLE FUSE: 1A
-** 0-10V INPUTS **:
+**0-10V Inputs**:
 • Input Impedance: 20KΩ
 • Resolution: 12 bits
 • Sample rate: 1KHz.
-** 0-10V OUTPUTS **:
+**0-10V Outputs**:
 • Minimum Output Load: 1KΩ
 • Resolution: 13 bits
-** 4-20mA INPUTS **:
+**4-20mA Inputs**:
 • Sample rate: 1KHz.
 • Input impedance: 150Ω
-4-20mA OUTPUTS:
+**4-20mA Outputs**:
 • Resistive load: Maximum 1 KΩ @ 24V external voltage
 • Maximum external voltage: 24V
-** OPEN DRAIN OUTPUTS **:
+**Open Drain Outputs**:
 • Drive capability: 24V/2A continuous, 4A peak
 • PWM Frequency 4.8KHz
 
