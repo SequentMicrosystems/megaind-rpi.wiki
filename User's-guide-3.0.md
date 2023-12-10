@@ -226,11 +226,11 @@ Typical configuration of the input loops:
 The 4-20mA outputs are driven by Open Drain MOSFETS with a common ground. Connect your 4-20mA
 receiver as shown in the following diagram:
 
-** LEGEND **:
-(1) External 4-20mA Transmitter
-(2) Industrial Automation Card
-(3) External Power Supply
-(4) External 4-20mA Receiver
+**LEGEND**:
+1. External 4-20mA Transmitter
+2. Industrial Automation Card
+3. External Power Supply
+4. External 4-20mA Receiver
 
 
 ## Optically-isolated Inputs
