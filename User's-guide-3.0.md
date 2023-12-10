@@ -166,7 +166,7 @@ If multiple Industrial Automation Card are stacked on top of each other, we reco
 24VDC power supply to power all the cards. The user must split the cable and run the wires to each
 card.
 
-** POWER CONSUMPTION **:
+**POWER CONSUMPTION**:
 - 50 mA @ +24V
 
 ## 0-10V Inputs
