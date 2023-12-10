@@ -94,7 +94,7 @@ sudo make install
 ```bash
 megaind
 ```
-The program will respond with a list of available commands.
+> The program will respond with a list of available commands.
 
 
 ## Board Layout
