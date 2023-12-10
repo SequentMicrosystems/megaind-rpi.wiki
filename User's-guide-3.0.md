@@ -139,7 +139,7 @@ control (jumpers removed) the RS485 signals. See the command line online help fo
 information.
 
 
-## 1-wire Port
+## 1-Wire Port
 
 The 1-Wire port is controlled by the local processor. It can be used to read temperatures using the
 DS18B20 temperature sensor.
