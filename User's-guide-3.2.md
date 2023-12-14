@@ -2,8 +2,7 @@
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/739c5bdc-37e6-48e2-a834-c3adfe916b27)
 
-The second generation of our Industrial Automation card brings to the Raspberry Pi platform all the
-building blocks required for Industrial Automation projects. Stackable to 8 levels, the card works with all Raspberry Pi versions, from Zero to 5.
+The second generation of our [Industrial Automation Card](https://sequentmicrosystems.com/products/industrial-raspberry-pi) brings to the Raspberry Pi platform all the building blocks required for Industrial Automation projects. Stackable to 8 levels, the card works with all Raspberry Pi versions, from Zero to 5.
 
 Two of the Raspberry Pi’s GPIO pins are used for I2C communication. Another pin is allocated for the
 interrupt handler, leaving 23 GPIO pins available for the user.
