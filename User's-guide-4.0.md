@@ -79,6 +79,8 @@ The four general purpose LED's can be associated with the analog inputs or other
 
 ## Quick Start-up Guide
 
+> For full documantation, go to [Software Setup](#software-setup)
+
 1. Plug your Industrial Automation Card on top of your Raspberry Pi and power up the system.
 2. Enable I2C communication on Raspberry Pi using raspi-config.
 3. Install the software from github.com:
