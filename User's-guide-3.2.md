@@ -144,7 +144,7 @@ https://github.com/SequentMicrosystems/megaind-rpi/blob/master/Modbus.md
 In both configurations the local processor needs to be programmed to release (switches ON) or control
 (switches OFF) the RS485 signals. See the command line online help for further information.
 
-# RS485 Terminator
+## RS485 Terminator
 
 The rightmost position of the configuration switch SW2 is used to enable the RS485 terminator. Set it
 ON if the Industrial Automation HAT is the last one on the RS485 chain.
