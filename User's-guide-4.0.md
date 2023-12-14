@@ -109,10 +109,10 @@ of any input, output or external process.
 
 The left three position of the connector J3 are used to select the stack level of the card:
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/a5b46de1-3406-42ad-970a-71fb549f056a) |
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/fa22ecaa-2fb6-4a6d-ad32-fd3c8b6d0253) |
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/66fb28d9-cd26-4c0f-802d-9e26bc0a0f69) |
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/489d24e5-fdc4-401b-922b-10f9081602ba)
+| | ![stack_level0](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/a5b46de1-3406-42ad-970a-71fb549f056a) | ![stack_level1](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/fa22ecaa-2fb6-4a6d-ad32-fd3c8b6d0253) | ![stack_level2](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/66fb28d9-cd26-4c0f-802d-9e26bc0a0f69) | ![stack_level3](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/489d24e5-fdc4-401b-922b-10f9081602ba) | ![stack_level4](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/4c4c1556-36ac-4e5a-be01-69bce14fbc5c) | ![stack_level5](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/6142e83b-ee67-4643-bc66-1c58df839609) | ![stack_level6](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/ba0d8fc6-2fbe-45e5-b2d0-01886863d0a1) | ![stack_level7](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/72aee1ff-1c3f-4166-bdf2-23af8569f498) |
+|:---------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| **Stack Level** | 0  | 1  | 2  | 3  | 4  | 5  | 6  | 7  |
+| **I2C Address** |0x50|0x51|0x52|0x53|0x54|0x55|0x56|0x57|
 
 
 
