@@ -1,6 +1,6 @@
 ## General Description
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/016b6def-5d72-46fe-9b74-eb3588383952)
+![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/739c5bdc-37e6-48e2-a834-c3adfe916b27)
 
 The second generation of our Industrial Automation card brings to the Raspberry Pi platform all the
 building blocks required for Industrial Automation projects. Stackable to 8 levels, the card works with all Raspberry Pi versions, from Zero to 5.
@@ -58,7 +58,7 @@ The four general purpose LED's can be associated with the analog inputs or other
 
 1. Industrial Automation Card for Raspberry Pi
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/e6277bf9-af8d-453c-9938-04da51baafd7)
+![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/40b69e1e-44f6-46af-b666-dc387c5e8ce3)
 
 2. Mounting hardware
     - Four M2.5x18mm male-female brass standoffs
@@ -71,8 +71,7 @@ The four general purpose LED's can be associated with the analog inputs or other
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/5e5a79a0-9b7b-4f56-afdc-e30cbf0b6205)
 
-> You do not need the jumpers when using only one Industrial Automation Card. See STACK LEVEL
-JUMPERS section if you plan to use multiple Industrial Automation Card.
+> You do not need the jumpers when using only one Industrial Automation Card. See `Stack Level` section if you plan to use multiple Industrial Automation Card.
 
 4. All the required female mating connectors
 
@@ -99,15 +98,15 @@ megaind
 
 ## Board Layout
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/5241cb73-9617-4505-93f4-293553762d81)
+![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/1612979d-e205-4a53-accd-f7f3d57d0547)
 
 Four General Purpose LEDs can be controlled in software. The LEDs can be activated to show the status
 of any input, output or external process.
 
 
-## Stack Level Jumpers
+## Stack Level
 
-The left three position of the connector J3 are used to select the stack level of the card:
+The left right positions of the switch SW1 are used to select the stack level of the card:
 
 | | ![stack_level0](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/a5b46de1-3406-42ad-970a-71fb549f056a) | ![stack_level1](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/fa22ecaa-2fb6-4a6d-ad32-fd3c8b6d0253) | ![stack_level2](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/66fb28d9-cd26-4c0f-802d-9e26bc0a0f69) | ![stack_level3](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/489d24e5-fdc4-401b-922b-10f9081602ba) | ![stack_level4](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/4c4c1556-36ac-4e5a-be01-69bce14fbc5c) | ![stack_level5](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/6142e83b-ee67-4643-bc66-1c58df839609) | ![stack_level6](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/ba0d8fc6-2fbe-45e5-b2d0-01886863d0a1) | ![stack_level7](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/72aee1ff-1c3f-4166-bdf2-23af8569f498) |
 |:---------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
@@ -124,9 +123,9 @@ The Industrial Automation Card contains a standard RS485 transceiver which can b
 the local processor and by Raspberry Pi. The desired configuration is set from two bypass jumpers on
 configuration connector J3.
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/3fc8527b-5763-4c59-a7d1-04579141d8fc)
+![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/5c186f14-f116-461e-8eb0-98810c9a6f95)
 
-If jumpers are installed, Raspberry Pi can communicate with any device with an RS485 interface. In this
+If switches are ON, Raspberry Pi can communicate with any device with an RS485 interface. In this
 configuration the card is a passive bridge which implements only the hardware levels required by the
 RS485 protocol. To use this configuration, you need to tell the local processor to release control of the
 RS485 bus:
@@ -135,16 +134,19 @@ RS485 bus:
 megaind 0 rs4845wr 0 0 0 0 0
 ```
 
-If jumpers are removed, the card operates as MODBUS slave and implements the MODBUS RTU
-protocol. Any MODBUS master can access all the card's inputs, and set all the outputs using standard
-MODBUS commands. A detailed list of commands implemented can be found on GitHub:
+If switches are OFF, the card operates as MODBUS slave and implements the MODBUS RTU protocol.
+Any MODBUS master can access all the card's inputs, and set all the outputs using standard MODBUS
+commands. A detailed list of commands implemented can be found on GitHub:
 
 https://github.com/SequentMicrosystems/megaind-rpi/blob/master/Modbus.md
 
-In both configurations the local processor needs to be programmed to release (jumpers installed) or
-control (jumpers removed) the RS485 signals. See the command line online help for further
-information.
+In both configurations the local processor needs to be programmed to release (switches ON) or control
+(switches OFF) the RS485 signals. See the command line online help for further information.
 
+# RS485 Terminator
+
+The rightmost position of the configuration switch SW2 is used to enable the RS485 terminator. Set it
+ON if the Industrial Automation HAT is the last one on the RS485 chain.
 
 ## 1-Wire Port
 
