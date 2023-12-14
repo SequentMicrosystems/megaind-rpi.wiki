@@ -373,7 +373,7 @@ Better calibration is possible using the calibration commands
 
 ## Software Setup
 
-1. Have your Raspberry Pi ready with the latest OS.
+1. Have your Raspberry Pi ready with the [latest OS](https://www.raspberrypi.com/software/).
 
 2. Enable I2C communication:
 ```bash
