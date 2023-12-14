@@ -65,7 +65,7 @@ The four general purpose LED's can be associated with the analog inputs or other
     - Four M2.5x5mm brass screws
     - Four M2.5 brass nuts
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/205d732b-9de2-4cd8-be4f-5e6898361994)
+![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/2df4f4aa-f8da-4f8f-ba5e-a7248c6dbe80)
 
 3. Two jumpers
 
