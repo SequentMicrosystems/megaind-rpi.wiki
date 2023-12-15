@@ -121,8 +121,6 @@ The Industrial Automation Card contains a standard RS485 transceiver which can b
 the local processor and by Raspberry Pi. The desired configuration is set from two bypass jumpers on
 configuration connector J3.
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/5c186f14-f116-461e-8eb0-98810c9a6f95)
-
 If switches are ON, Raspberry Pi can communicate with any device with an RS485 interface. In this
 configuration the card is a passive bridge which implements only the hardware levels required by the
 RS485 protocol. To use this configuration, you need to tell the local processor to release control of the
