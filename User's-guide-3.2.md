@@ -66,13 +66,7 @@ The four general purpose LED's can be associated with the analog inputs or other
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/2df4f4aa-f8da-4f8f-ba5e-a7248c6dbe80)
 
-3. Two jumpers
-
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/5e5a79a0-9b7b-4f56-afdc-e30cbf0b6205)
-
-> You do not need the jumpers when using only one Industrial Automation Card. See [Stack Level](#stack-level) section if you plan to use multiple Industrial Automation Card.
-
-4. All the required female mating connectors
+3. All the required female mating connectors
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/dbe22a76-0f24-4c5f-85ed-6081ef4de845)
 
