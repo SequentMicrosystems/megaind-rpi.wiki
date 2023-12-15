@@ -172,19 +172,7 @@ card.
 
 ## 0-10V Inputs
 
-The Industrial Automation Card can measure four 0-10V or -10V to +10V signals using 12 bit A/D
-converters embedded in the STM microcontroller. Thus, the 1 bit error in the first case is 2.4mV, while in
-the second case is 4.9mV. One jumper per each channel permits switching the input range from 0-10V to
--10V-+10V.
-
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/f10e6015-dba4-4b1c-8462-06f540fd5348)
-
->> 0-10V INPUTS CONFIGURATION: JUMPERS OFF
-
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/605cd213-0e5e-4708-89f4-69086bbdad6f)
-
->> ±10V INPUTS CONFIGURATIONL JUMPERS ON
-
+The Industrial Automation Card can measure four 0-10V or -10V to +10V signals using 12 bit A/D converters embedded in the STM microcontroller. Thus, the 1 bit error in the first case is 2.4mV, while in the second case is 4.9mV. Four position DIP Switch SW1 selects the input range. Set the switches ON to read -10V to +10V, or OFF to read 0-10V signals.
 
 ## 0-10V Outputs
 
