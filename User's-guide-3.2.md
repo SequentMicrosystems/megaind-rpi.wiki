@@ -148,7 +148,7 @@ DS18B20 temperature sensor.
 
 ## Raspberry Pi Header
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/8833f18e-df0c-4b60-b90e-22839ee4e7e9)
+![image_2023_12_15T01_00_10_945Z](https://github.com/SequentMicrosystems/megaind-rpi/assets/16224602/7a2bc4a2-0d2a-4e6e-8fc9-8f79d7bba9d8)
 
 
 ## Power Requirements
