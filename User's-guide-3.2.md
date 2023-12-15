@@ -98,6 +98,9 @@ megaind
 Four General Purpose LEDs can be controlled in software. The LEDs can be activated to show the status
 of any input, output or external process.
 
+## Configuration DIP Switch
+
+The 6 position DIP Switch selects the stack level and routes the RS485 to the Raspberry Pi serial port 1 (GPIO pins 14 and 15). The three leftmost positions are used for the stack level, as shown in the following section. Positions 4 and 5, when set to ON, disconnect the RS485 port from the local processor and connect it to Raspberry Pi. Position 6 is for the RS485 terminator. Set this switch on if your card is the last one on the RS485 chain.
 
 ## Stack Level
 
@@ -138,10 +141,6 @@ https://github.com/SequentMicrosystems/megaind-rpi/blob/master/Modbus.md
 In both configurations the local processor needs to be programmed to release (switches ON) or control
 (switches OFF) the RS485 signals. See the command line online help for further information.
 
-## RS485 Terminator
-
-The rightmost position of the configuration switch SW2 is used to enable the RS485 terminator. Set it
-ON if the Industrial Automation HAT is the last one on the RS485 chain.
 
 ## 1-Wire Port
 
