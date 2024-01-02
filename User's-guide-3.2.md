@@ -277,7 +277,7 @@ megaind <id> uincal <channel> <value>
 ```
 Reset Calibration of 0-10V Inputs:
 ```bash
-megaind <id> uncalrst <channel>
+megaind <id> uincalrst <channel>
 ```
 Calibrate 4-20mA Inputs:
 ```bash
