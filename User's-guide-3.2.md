@@ -127,7 +127,7 @@ RS485 protocol. To use this configuration, you need to tell the local processor 
 RS485 bus:
 
 ```bash
-megaind 0 rs4845wr 0 0 0 0 0
+megaind 0 rs485wr 0 0 0 0 0
 ```
 
 If switches are OFF, the card operates as MODBUS slave and implements the MODBUS RTU protocol.
