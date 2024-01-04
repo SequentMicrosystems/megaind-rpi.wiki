@@ -225,9 +225,9 @@ receiver as shown in the following diagram:
 ## Optically-isolated Inputs
 
 The Industrial Automation Card has four optically isolated inputs which can measure signals between 5V
-to 12V. Each channel has a 4.3K internal resistor in series with the input.
+to 24V. Each channel has a  0.5W 4.7K internal resistor in series with the input.
 
-![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/051eb9d7-80f5-4c97-b61e-d05594b70aee)
+![Ind_opto](https://github.com/SequentMicrosystems/megaind-rpi/assets/16224602/f6f5249e-1bd1-4960-889c-8947bccac48a)
 
 >> OPTICALLY ISOLATED INPUTS CONFIGURATION
 
